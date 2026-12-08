@@ -14,7 +14,7 @@
   <tr>
     <td bgcolor="#0D1117">
       <pre>
-<span>hanan@zbook</span>:<span>~</span>$ whoami
+hanan@zbook:~$ whoami
 Communication & Information Engineering Student
 
 hanan@zbook:~$ interests
@@ -37,51 +37,7 @@ hanan@zbook:~$ _
 </table>
 
 </div>
-===================================================== -->
-<!--                       HEADER                           -->
-<!-- ====================================================== -->
 
-<p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,35:2563EB,70:06B6D4,100:10B981&height=250&section=header&text=Hanan%20Bahi&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38"
-  />
-</p>
-
-<h2 align="center">
-  👋 Hi, I'm Hanan!
-</h2>
-
-<p align="center">
-  <b>Communication & Information Engineering Student</b>
-</p>
-
-<p align="center">
-  ☁️ Cloud Computing
-  &nbsp; • &nbsp;
-  💻 Software Engineering
-  &nbsp; • &nbsp;
-  🌐 Computer Networks
-</p>
-
-<p align="center">
-  🌱 Open-Source Contributions
-  &nbsp; • &nbsp;
-  ⚙️ Systems & Infrastructure
-</p>
-
-<br>
-
-<!-- ====================================================== -->
-<!--                    TYPING ANIMATION                    -->
-<!-- ====================================================== -->
-
-<p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1200&color=7C3AED&center=true&vCenter=true&width=750&lines=Communication+%26+Information+Engineering+Student;Exploring+Cloud+Computing+%E2%98%81%EF%B8%8F;Building+Software+Engineering+Foundations+%F0%9F%92%BB;Learning+Computer+Networks+%F0%9F%8C%90;Contributing+to+Open+Source+%F0%9F%8C%B1"
-  />
-</p>
-
-<br>
 
 ---
 
