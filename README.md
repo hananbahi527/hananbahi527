@@ -8,36 +8,41 @@
   />
 </p>
 
-<div align="center">
+<h2 align="center">
+  👋 Hi, I'm Hanan!
+</h2>
 
-<table>
-  <tr>
-    <td bgcolor="#0D1117">
-      <pre>
-hanan@zbook:~$ whoami
-Communication & Information Engineering Student
+<p align="center">
+  <b>Communication & Information Engineering Student</b>
+</p>
 
-hanan@zbook:~$ interests
-Cloud Computing | Linux | Networking | Systems
+<p align="center">
+  ☁️ Cloud Computing
+  &nbsp; • &nbsp;
+  💻 Software Engineering
+  &nbsp; • &nbsp;
+  🌐 Computer Networks
+</p>
 
-hanan@zbook:~$ currently
-Exploring cloud infrastructure
-Building software engineering foundations
-Contributing to open source
+<p align="center">
+  🌱 Open-Source Contributions
+  &nbsp; • &nbsp;
+  ⚙️ Systems & Infrastructure
+</p>
 
-hanan@zbook:~$ cat goals.txt
-Become a Cloud Engineer
-Understand systems from the inside out
-Build things that actually work.
+<br>
 
-hanan@zbook:~$ _
-      </pre>
-    </td>
-  </tr>
-</table>
+<!-- ====================================================== -->
+<!--                    TYPING ANIMATION                    -->
+<!-- ====================================================== -->
 
-</div>
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1200&color=7C3AED&center=true&vCenter=true&width=750&lines=Communication+%26+Information+Engineering+Student;Exploring+Cloud+Computing+%E2%98%81%EF%B8%8F;Building+Software+Engineering+Foundations+%F0%9F%92%BB;Learning+Computer+Networks+%F0%9F%8C%90;Contributing+to+Open+Source+%F0%9F%8C%B1"
+  />
+</p>
 
+<br>
 
 ---
 
