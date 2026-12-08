@@ -1,135 +1,248 @@
-# Hanan Bahi
+<!-- ====================================================== -->
+<!--                       HEADER                           -->
+<!-- ====================================================== -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=9FFFFF&center=true&vCenter=true&width=750&lines=Communication+%26+Information+Engineering+Student;Exploring+Cloud+%26+Systems+Engineering;Building+and+Learning+Through+Open+Source;Curious+About+What+Happens+Under+the+Hood" alt="Communication and Information Engineering student exploring cloud and systems engineering" />
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,35:2563EB,70:06B6D4,100:10B981&height=250&section=header&text=Hanan%20Bahi&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38"
+  />
+</p>
+
+<h2 align="center">
+  👋 Hi, I'm Hanan!
+</h2>
+
+<p align="center">
+  <b>Communication & Information Engineering Student</b>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/hanan-bahi-511940386/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-9FFFFF?style=flat-square&logo=linkedin&logoColor=0D1117" alt="Connect on LinkedIn" />
-  </a>
-  <a href="https://github.com/hananbahi527">
-    <img src="https://img.shields.io/badge/GitHub-Follow-FF2E88?style=flat-square&logo=github&logoColor=white" alt="Follow on GitHub" />
-  </a>
+  ☁️ Cloud Computing
+  &nbsp; • &nbsp;
+  💻 Software Engineering
+  &nbsp; • &nbsp;
+  🌐 Computer Networks
+</p>
+
+<p align="center">
+  🌱 Open-Source Contributions
+  &nbsp; • &nbsp;
+  ⚙️ Systems & Infrastructure
+</p>
+
+<br>
+
+<!-- ====================================================== -->
+<!--                    TYPING ANIMATION                    -->
+<!-- ====================================================== -->
+
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1200&color=7C3AED&center=true&vCenter=true&width=750&lines=Communication+%26+Information+Engineering+Student;Exploring+Cloud+Computing+%E2%98%81%EF%B8%8F;Building+Software+Engineering+Foundations+%F0%9F%92%BB;Learning+Computer+Networks+%F0%9F%8C%90;Contributing+to+Open+Source+%F0%9F%8C%B1"
+  />
+</p>
+
+<br>
+
+---
+
+<!-- ====================================================== -->
+<!--                       ABOUT ME                         -->
+<!-- ====================================================== -->
+
+<h2 align="center">✨ About Me</h2>
+
+<p align="center">
+  I'm a <b>Communication & Information Engineering student</b>
+  building a technical foundation in <b>cloud computing,
+  software engineering, and computer networks</b>.
+</p>
+
+<p align="center">
+  I'm especially interested in how software and infrastructure
+  work together, and I learn by building projects and contributing
+  to real-world open-source codebases.
 </p>
 
 ---
 
-## About Me
+<!-- ====================================================== -->
+<!--                    MY TECH STACK                       -->
+<!-- ====================================================== -->
+<h2 align="center">🛠️ My Tech Stack</h2>
 
-I'm a **Communication & Information Engineering student at Zewail City**, interested in understanding how software, hardware, and infrastructure work together.
+<p align="center">
+  <i>Technologies I'm learning, building with, and exploring</i>
+</p>
 
-My main areas of interest are **cloud computing, systems engineering, computer networks, and the software that connects them**. I learn by building projects, exploring unfamiliar codebases, solving engineering problems, and contributing to open source.
+<br>
 
-I’m especially curious about what happens under the hood — from operating systems and computer architecture to large-scale infrastructure.
+<!-- Programming -->
 
-```text
-hanan@github:~$ whoami
 
-Engineering student
-Cloud & systems enthusiast
-Open-source contributor
-Always curious about what's happening under the hood
-```
 
-## Featured Projects
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,cpp" />
 
-### ☁️ Intelligent Cloud Infrastructure Anomaly Detection Using PCA
+<!-- Web -->
 
-[View repository](https://github.com/hananbahi527/Intelligent-Cloud-Infrastructure-Anomaly-Detection-Using-PCA)
 
-A project exploring multivariate anomaly detection in cloud infrastructure by combining monitoring concepts, linear algebra, and Principal Component Analysis (PCA).
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs" />
+</p>
 
-**Focus:** Python · PCA · Linear Algebra · Cloud Observability
 
-<sub>Status: In development</sub>
+<!-- Cloud -->
 
-### 🛣️ Matab — AI-Powered Road Inspection & Damage Reporting
 
-[View repository](https://github.com/hananbahi527/AI-Powered-Road-Inspection-Damage-Reporting-System)
 
-A team project focused on AI-assisted road damage detection, geotagged reporting, interactive mapping, and duplicate-report identification.
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=docker" />
+  <img src="https://img.icons8.com/fluency/96/cloud.png" width="48" height="48" alt="Cloud Computing"/>
 
-**Focus:** Python · Computer Vision · AI · Geospatial Data
 
-<sub>Status: Under development</sub>
 
-### 🔊 2N2222 Common Emitter Audio Amplifier
+<!-- AI -->
 
-[View repository](https://github.com/hananbahi527/Audio-Amplifier)
 
-An electronics project implementing a single-stage common-emitter audio amplifier using a 2N2222 transistor, with a focus on transistor biasing, signal amplification, and circuit implementation.
 
-**Focus:** Analog Electronics · Circuit Design · Hardware
 
-### 🚦 Traffic Light Control System
 
-[View repository](https://github.com/hananbahi527/Traffic-light-system)
 
-A sequential traffic-light controller built using the NE555 timer and CD4017 decade counter, demonstrating hardware-based sequencing and diode logic.
+<!-- Networking & Cybersecurity -->
 
-**Focus:** Digital Electronics · Logic Design · Hardware
+
+
+
+
+<!-- Engineering -->
+
+
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=matlab,git,github,vscode,linux" />
+</p>
+
+<!-- ====================================================== -->
+<!--                  CURRENTLY LEARNING                    -->
+<!-- ====================================================== -->
+
+
+<h2 align="center">🌱 Currently Learning</h2>
+
+<table align="center">
+  <tr>
+    <td align="center" width="200">
+      <h3>☁️ Cloud Computing</h3>
+      <sub>Cloud Fundamentals</sub><br>
+      <sub>AWS & Cloud Services</sub><br>
+      <sub>Virtualization & Infrastructure</sub>
+    </td>
+    <td align="center" width="200">
+      <h3>🌐 Networking</h3>
+      <sub>Computer Networks</sub><br>
+      <sub>Network Protocols</sub><br>
+      <sub>Network Architecture</sub>
+    </td>
+    <td align="center" width="200">
+      <h3>🤖 Machine Learning</h3>
+      <sub>ML Fundamentals</sub><br>
+      <sub>Supervised & Unsupervised Learning</sub><br>
+      <sub>Model Training & Evaluation</sub>
+    </td>
+    <td align="center" width="200">
+      <h3>🧠 AI</h3>
+      <sub>AI Fundamentals</sub><br>
+      <sub>AI Applications</sub><br>
+      <sub>Intelligent Systems</sub>
+    </td>
+  </tr>
+</table>
+
 
 ---
 
-## Learning Journey
-
-I enjoy exploring different layers of computing and understanding how they fit together.
-
-| Area | Current interests |
-| --- | --- |
-| ☁️ Cloud & Infrastructure | Cloud computing, virtualization, deployment |
-| 🐧 Systems Engineering | Linux, operating systems, containers |
-| 🌐 Networking | TCP/IP, routing, subnetting, DNS |
-| ⚙️ Software Engineering | Python, programming fundamentals, testing |
-| 🖥️ Hardware Architecture | CPU/GPU architecture and computer systems |
-| 📐 Engineering Mathematics | Linear Algebra, Signals & Systems |
-
-I'm particularly interested in the connection between **hardware, operating systems, and cloud infrastructure**.
-
-## Tech Toolbox
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,html,css,cpp,linux,docker,git,github,vscode" alt="Technologies and tools: Python, JavaScript, HTML, CSS, C++, Linux, Docker, Git, GitHub, and VS Code" />
-</p>
-
-- **Programming:** Python · JavaScript · C++ (foundational)
-- **Infrastructure & Systems:** Linux · Docker · Virtualization
-- **Networking:** TCP/IP · Routing · Subnetting · DNS
-
-<sub>This list reflects technologies I've worked with or am currently exploring; it isn't a claim of expertise in every tool.</sub>
 
 ---
 
-## GitHub Activity
+<!-- ====================================================== -->
+<!--                     OPEN SOURCE                        -->
+<!-- ====================================================== -->
+
+
+
+<!-- ====================================================== -->
+<!--                    GITHUB STATS                        -->
+<!-- ====================================================== -->
+
+<!-- ====================================================== -->
+<!--                    GITHUB ACTIVITY                    -->
+<!-- ====================================================== -->
+
+## 📊 GitHub Activity
+
 
 <p align="center">
-  <img src="./profile/stats.svg" width="49%" alt="GitHub statistics" />
-  <img src="./profile/top-langs.svg" width="49%" alt="Most used programming languages" />
+  <img
+    src="./profile/stats.svg?v=20261121"
+    alt="Hanan's GitHub Stats"
+    width="49%"
+  />
+  <img
+    src="./profile/top-langs.svg"
+    alt="Hanan's Most Used Languages"
+    width="49%"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com/?user=hananbahi527&hide_border=true&background=0D1117&ring=FF2E88&fire=FF2E88&currStreakLabel=FFD43B&sideLabels=9FFFFF&dates=9FFFFF&currStreakNum=FFD43B&sideNums=FF2E88&currStreakBG=0D1117&sideBG=0D1117"
+    alt="Hanan's GitHub Streak"
+  />
 </p>
 
 ---
 
-## Beyond the Terminal
+<!-- ====================================================== -->
+<!--                     CONNECT                            -->
+<!-- ====================================================== -->
 
-- 🐶 My GitHub profile has a dog as its unofficial mascot.
-- 🔍 I enjoy investigating how things work rather than just using them.
-- 🧩 I like exploring unfamiliar repositories and understanding their architecture.
-- 💡 I'm fascinated by the connection between low-level computing and large-scale infrastructure.
-
-## Let's Connect
-
-I'm always happy to connect with developers, open-source contributors, and people interested in engineering and technology.
+<h2 align="center">🌐 Connect With Me</h2>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/hanan-bahi-511940386/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-FF2E88?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
-  </a>
-  <a href="https://github.com/hananbahi527">
-    <img src="https://img.shields.io/badge/GitHub-Explore%20My%20Work-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="Explore my GitHub" />
-  </a>
+
+<a href="mailto:s-hanan.elboghdadi@zewailcity.edu.eg">
+  <img
+    src="https://img.shields.io/badge/Email-7C3AED?style=for-the-badge&logo=gmail&logoColor=white"
+  />
+</a>
+
+<a href="https://www.linkedin.com/in/hanan-bahi-511940386/">
+  <img
+    src="https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white"
+  />
+</a>
+
+<a href="https://github.com/hananbahi527">
+  <img
+    src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=white"
+  />
+</a>
+
+</p>
+
+<br>
+
+<!-- ====================================================== -->
+<!--                       FOOTER                           -->
+<!-- ====================================================== -->
+
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:10B981,35:06B6D4,70:2563EB,100:7C3AED&height=140&section=footer"
+  />
 </p>
 
 <p align="center">
-  <i>“Understand the system. Build with purpose. Keep exploring.”</i>
-</p>
+
