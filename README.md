@@ -8,6 +8,45 @@
   />
 </p>
 
+<div align="center">
+
+<table>
+  <tr>
+    <td bgcolor="#0D1117">
+      <pre>
+<span>hanan@zbook</span>:<span>~</span>$ whoami
+Communication & Information Engineering Student
+
+hanan@zbook:~$ interests
+Cloud Computing | Linux | Networking | Systems
+
+hanan@zbook:~$ currently
+Exploring cloud infrastructure
+Building software engineering foundations
+Contributing to open source
+
+hanan@zbook:~$ cat goals.txt
+Become a Cloud Engineer
+Understand systems from the inside out
+Build things that actually work.
+
+hanan@zbook:~$ _
+      </pre>
+    </td>
+  </tr>
+</table>
+
+</div>
+===================================================== -->
+<!--                       HEADER                           -->
+<!-- ====================================================== -->
+
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,35:2563EB,70:06B6D4,100:10B981&height=250&section=header&text=Hanan%20Bahi&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38"
+  />
+</p>
+
 <h2 align="center">
   👋 Hi, I'm Hanan!
 </h2>
