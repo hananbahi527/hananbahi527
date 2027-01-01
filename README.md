@@ -11,25 +11,6 @@
 <h2 align="center">
   👋 Hi, I'm Hanan!
 </h2>
-
-<p align="center">
-  <b>Communication & Information Engineering Student</b>
-</p>
-
-<p align="center">
-  ☁️ Cloud Computing
-  &nbsp; • &nbsp;
-  💻 Software Engineering
-  &nbsp; • &nbsp;
-  🌐 Computer Networks
-</p>
-
-<p align="center">
-  🌱 Open-Source Contributions
-  &nbsp; • &nbsp;
-  ⚙️ Systems & Infrastructure
-</p>
-
 <br>
 
 <!-- ====================================================== -->
